@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 222 30% 14%;
+  --card: 0 0% 100%;
+  --primary: 217 71% 38%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 214 32% 93%;
+  --secondary-foreground: 222 30% 20%;
+  --muted: 214 32% 95%;
+  --muted-foreground: 215 16% 42%;
+  --destructive: 0 72% 48%;
+  --border: 214 25% 86%;
+}
+
+body { @apply bg-background text-foreground antialiased; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
