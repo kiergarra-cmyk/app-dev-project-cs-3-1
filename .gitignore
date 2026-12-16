@@ -1,0 +1,6 @@
+
+.postman/
+postman/
+/package-lock.json
+/backend/package-lock.json
+/app-dev-project-cs-3-1/
